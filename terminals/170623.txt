@@ -1,0 +1,19 @@
+---
+pid: 27900
+cwd: "C:\\Users\\alizeeleah\\Documents\\个人网站"
+command: "npm run dev"
+started_at: 2026-07-07T05:27:33.568Z
+running_for_ms: 51784318 
+---
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> liuhaiyun-portfolio@0.0.1 dev
+> vite
+
+
+  VITE v5.4.21  ready in 1130 ms
+
+  ➜  Local:   http://localhost:4173/
+  ➜  Network: http://192.168.56.1:4173/
+  ➜  Network: http://192.168.99.1:4173/
+  ➜  Network: http://192.168.1.27:4173/

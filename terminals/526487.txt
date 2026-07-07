@@ -1,0 +1,64 @@
+---
+pid: 924
+cwd: "C:\\Users\\alizeeleah\\project"
+command: "Set-Location \"C:\\Users\\alizeeleah\\Desktop\\haoqi-clone\"; npx create-next-app@latest project --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes 2>&1"
+started_at: 2026-07-07T05:50:15.631Z
+running_for_ms: 385371   
+---
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+npm warn exec The following package was not found and will be installed: create-next-app@16.2.10
+Creating a new Next.js app in C:\Users\alizeeleah\Desktop\haoqi-clone\project.
+
+Using npm.
+
+Initializing project with template: app-tw 
+
+
+Installing dependencies:
+- next
+- react
+- react-dom
+
+Installing devDependencies:
+- @tailwindcss/postcss
+- @types/node
+- @types/react
+- @types/react-dom
+- eslint
+- eslint-config-next
+- tailwindcss
+- typescript
+
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+added 356 packages, and audited 357 packages in 6m
+
+145 packages are looking for funding
+  run `npm fund` for details
+
+2 moderate severity vulnerabilities
+
+To address all issues (including breaking changes), run:
+  npm audit fix --force
+
+Run `npm audit` for details.
+npm warn allow-scripts 2 packages have install scripts not yet covered by allowScripts:
+npm warn allow-scripts   unrs-resolver@1.12.2 (postinstall: node postinstall.js)
+npm warn allow-scripts   sharp@0.34.5 (install: node install/check.js || npm run build)
+npm warn allow-scripts
+npm warn allow-scripts Run `npm approve-scripts --allow-scripts-pending` to review, or `npm approve-scripts <pkg>` to allow.
+
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+Generating route types...
+✓ Types generated successfully
+
+Initialized a git repository.
+
+Success! Created project at C:\Users\alizeeleah\Desktop\haoqi-clone\project
+
+
+---
+exit_code: 0
+elapsed_ms: 388365
+ended_at: 2026-07-07T05:56:43.996Z
+---

@@ -1,0 +1,22 @@
+---
+pid: 38396
+cwd: "C:\\Users\\alizeeleah"
+command: "bunx cursor-talk-to-figma-socket"
+started_at: 2026-07-07T16:01:52.755Z
+running_for_ms: 13724979 
+---
+Resolving dependencies
+Resolved, downloaded and extracted [2]
+Saved lockfile
+WebSocket server running on port 3055
+New client connected
+New client connected
+
+=== Received message from client ===
+Type: join, Channel: mh1zohxk
+Full message: {
+  "type": "join",
+  "channel": "mh1zohxk"
+}
+
+✓ Client joined channel "mh1zohxk" (1 total clients)

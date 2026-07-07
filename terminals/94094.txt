@@ -1,0 +1,38 @@
+---
+pid: 22168
+cwd: "C:\\Users\\alizeeleah\\project"
+command: "cd C:\\Users\\alizeeleah\\project ; npm run dev"
+started_at: 2026-07-07T04:59:54.413Z
+running_for_ms: 525734   
+---
+npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> portfolio@0.1.0 dev
+> vite
+
+
+  VITE v5.4.21  ready in 693 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.168.56.1:5173/
+  ➜  Network: http://192.168.99.1:5173/
+  ➜  Network: http://192.168.1.27:5173/
+13:08:04 [vite] vite.config.ts changed, restarting server...
+13:08:04 [vite] vite.config.ts changed, restarting server...
+13:08:04 [vite] server restarted.
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://192.168.56.1:3000/
+  ➜  Network: http://192.168.99.1:3000/
+  ➜  Network: http://192.168.1.27:3000/
+
+  ➜  Local:   http://localhost:3000/
+  ➜  Network: http://192.168.56.1:3000/
+  ➜  Network: http://192.168.99.1:3000/
+  ➜  Network: http://192.168.1.27:3000/
+
+---
+exit_code: 1
+elapsed_ms: 526820
+ended_at: 2026-07-07T05:08:41.233Z
+---
