@@ -3,7 +3,7 @@ pid: 38396
 cwd: "C:\\Users\\alizeeleah"
 command: "bunx cursor-talk-to-figma-socket"
 started_at: 2026-07-07T16:01:52.755Z
-running_for_ms: 13724979 
+running_for_ms: 15889719 
 ---
 Resolving dependencies
 Resolved, downloaded and extracted [2]

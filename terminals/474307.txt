@@ -3,7 +3,7 @@ pid: 4376
 cwd: "C:\\Users\\alizeeleah\\Desktop\\haoqi-clone\\project"
 command: "Set-Location \"C:\\Users\\alizeeleah\\Desktop\\haoqi-clone\\project\"; npm run dev 2>&1"
 started_at: 2026-07-07T06:15:02.810Z
-running_for_ms: 48934924 
+running_for_ms: 51099664 
 ---
 npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 

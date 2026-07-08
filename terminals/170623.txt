@@ -3,7 +3,7 @@ pid: 27900
 cwd: "C:\\Users\\alizeeleah\\Documents\\个人网站"
 command: "npm run dev"
 started_at: 2026-07-07T05:27:33.568Z
-running_for_ms: 51784318 
+running_for_ms: 53949988 
 ---
 npm warn Unknown env config "devdir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 
